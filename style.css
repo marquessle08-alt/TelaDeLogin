@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background-color: #eae9ea;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 5px;
+    height: 50vh;
+    width: 30vw;
+    background-color: white;
+    align-items: center;
+}
+#container h1{
+    font-size: 26px;
+    margin-top: 2vh;
+    margin-bottom: 3vh;
+}
+#container input{
+    width: 25vw;
+    height: 7vh;
+    border-radius: 5px;
+    border: 1px solid #eae9ea;
+    outline: line;
+    padding-left: 5px;
+    margin-bottom: 3vh;
+}
+#container button{
+    width: 25vw;
+    height: 7vh;
+    border-radius: 5px;
+    background-color: blue;
+    border: none;
+    cursor: pointer;
+    color: white;
+    margin-top: 2vh;
+    font-weight: 600;
+}
+#container p{
+    font-size: 12px;
+    margin-top: 3vh;
+
+
+}
+#container a{
+    text-decoration: none;
+    color: #0b57d0;
+
+}
